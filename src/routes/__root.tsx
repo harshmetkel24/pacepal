@@ -29,7 +29,12 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'TanStack Start Starter',
+        title: 'Pacepal | Daily Study Agent',
+      },
+      {
+        name: 'description',
+        content:
+          'Pacepal remembers what you are learning and hands you a daily study plan, ready to plug into Mastra.',
       },
     ],
     links: [
